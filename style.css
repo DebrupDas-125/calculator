@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Calculator Box */
+.calculator {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    width: 320px;
+}
+
+/* Display */
+.calculator input {
+    width: 100%;
+    height: 70px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: right;
+    font-size: 2rem;
+    padding: 10px;
+    color: #fff;
+    background: rgba(0,0,0,0.7);
+}
+
+/* Button rows */
+.calculator div {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+.calculator button {
+    flex: 1;
+    padding: 18px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: white;
+    background: rgba(255,255,255,0.1);
+    transition: 0.2s;
+}
+
+/* Hover effect */
+.calculator button:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.2);
+}
+
+/* Special buttons styling */
+.calculator button:nth-child(4) {
+    background: #ff7a18;
+}
+
+/* Equals button */
+.calculator div:last-child button:last-child {
+    background: #00c6ff;
+}
+
+/* AC button */
+.calculator div:first-child button:first-child {
+    background: #4bbdff;
+}
+
+/* DEL button */
+.calculator div:first-child button:nth-child(2) {
+    background: #ff425b;
+}
